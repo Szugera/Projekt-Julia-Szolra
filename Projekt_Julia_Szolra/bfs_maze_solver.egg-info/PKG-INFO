@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: bfs-maze-solver
+Version: 1.0.0
+Summary: Znajdowanie najkrótszej ścieżki w labiryncie za pomocą BFS
+Author: Julia Szołdra
+License-Expression: MIT
+Requires-Python: >=3.11
