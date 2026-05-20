@@ -1,0 +1,25 @@
+[project]
+name = "bfs-maze-solver"
+version = "1.0.0"
+description = "Znajdowanie najkrótszej ścieżki w labiryncie za pomocą BFS"
+authors = [{ name = "Julia Szołdra" }]
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.4",
+]
+
+[project.scripts]
+bfs_maze = "app.main:main"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
