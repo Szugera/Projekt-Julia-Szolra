@@ -1,0 +1,2 @@
+[console_scripts]
+bfs_maze = app.main:main
